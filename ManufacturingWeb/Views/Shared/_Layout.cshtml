@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ManufacturingWeb</title>
+
+    <!-- Link to Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Link to Bootstrap CSS -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- Custom CSS for styles -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ManufacturingWeb.styles.css" asp-append-version="true" />
+
+    <!-- Custom styles added -->
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f7fc; /* Light background color */
+            margin: 0;
+            height: 100%;
+        }
+        /* Ensure the body and html take full height */
+
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+        /* Main wrapper should be flexbox layout to handle sidebar and content */
+
+        .main-layout {
+            display: flex;
+            min-height: 100vh; /* Ensure it takes up the full viewport height */
+            flex-direction: column; /* Sidebar and content side by side */
+        }
+        /* Sidebar should be fixed on the left, and content should not overlap */
+
+        .sidebar-wrapper {
+            position: fixed;
+            top: 56px; /* Adjust this to your navbar height if necessary */
+            bottom: 0;
+            left: 0;
+            width: 220px; /* Sidebar width */
+            background-color: #f5f5f5;
+            overflow-y: auto; /* Optional: scroll the sidebar content if it's too tall */
+            padding-top: 20px;
+            z-index: 10; /* Make sure sidebar stays on top */
+            height: calc(100vh - 56px);
+        }
+        /* Content area should take up the remaining space */
+
+        .content-wrapper {
+            flex: 1;
+            margin-left: 220px;
+            padding: 20px;
+            background-color: #fff;
+            padding-bottom: 60px;
+        }
+        /* Navbar custom styles */
+
+        .navbar {
+            background: linear-gradient(90deg, #4e73df, #1cc88a); /* Gradient background */
+            color: #fff;
+        }
+
+        .navbar-brand, .navbar-nav .nav-link {
+            color: #fff !important;
+        }
+
+            .navbar-brand:hover, .navbar-nav .nav-link:hover {
+                color: #f8f9fa !important;
+                text-decoration: underline;
+            }
+        /* Styling the footer */
+
+        footer {
+            position: fixed; /* keep it fixed */
+            bottom: 0; /* stick to bottom */
+            left: 220px; /* align with sidebar */
+            right: 0; /* stretch across remaining width */
+            background-color: #1cc88a;
+            color: white;
+            padding: 10px 0;
+            height: 50px;
+            text-align: center;
+            z-index: 20;
+        }
+
+            footer a {
+                color: #f4f7fc;
+                text-decoration: none;
+            }
+
+                footer a:hover {
+                    text-decoration: underline;
+                }
+
+        .footer .container {
+            padding: 0 !important; /* Ensure no padding inside the footer container */
+            margin: 0 !important; /* Ensure no margin inside the footer container */
+            text-align: center;
+        }
+        /* Main content area */
+
+        .container {
+            margin-top: 50px;
+        }
+
+        main {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        /* Add some card styles for any sections */
+
+        .card {
+            border-radius: 8px;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        /* Add padding and margin to sections */
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #4e73df; /* Blue title */
+        }
+
+        .btn-custom {
+            background-color: #4e73df;
+            color: white;
+        }
+
+            .btn-custom:hover {
+                background-color: #2e59d9;
+                color: white;
+            }
+
+        .navbar-toggler-icon {
+            background-color: white; /* White toggle icon */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">ManufacturingWeb</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="main-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar-wrapper">
+            @Html.Partial("_Sidebar")
+        </aside>
+
+        <!-- Page Content -->
+        <main class="content-wrapper">
+            @RenderBody()
+        </main>
+
+        <!-- Footer
+        <footer class="border-top footer text-muted">
+            <div class="container">
+                &copy; 2025 - ManufacturingWeb -
+                <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+            </div>
+        </footer>-->
+    </div>
+</body>
+<!-- JavaScript libraries -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</html>

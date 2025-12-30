@@ -1,0 +1,44 @@
+﻿@model Manufacturing.Data.Models.Component
+@using Manufacturing.Data.Models
+@{
+    var customers = ViewBag.Customers as List<SelectListItem> ?? new List<SelectListItem>();
+}
+
+<h2>Edit Component</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="ComponentName"></label>
+        <input asp-for="ComponentName" class="form-control" />
+        <span asp-validation-for="ComponentName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="PartNo"></label>
+        <input asp-for="PartNo" class="form-control" />
+        <span asp-validation-for="PartNo" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ECN"></label>
+        <input asp-for="ECN" class="form-control" />
+        <span asp-validation-for="ECN" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="CustomerId">Customer</label>
+        <select asp-for="CustomerId" class="form-control" asp-items="@(new SelectList(customers, "Value", "Text", Model.CustomerId))">
+            <option value="">-- Select Customer --</option>
+        </select>
+        <span asp-validation-for="CustomerId" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

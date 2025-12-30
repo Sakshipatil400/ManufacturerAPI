@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ManufacturingAPI\\ManufacturingAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ManufacturingWeb\\ManufacturingWeb.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

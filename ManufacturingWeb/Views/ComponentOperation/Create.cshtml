@@ -1,0 +1,46 @@
+﻿@model Manufacturing.Data.Models.ComponentOperation
+@using Manufacturing.Data.Models
+
+@{
+    ViewData["Title"] = "Create Component Operation";
+}
+
+<h2>Create Component Operation</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label for="MachineId">Machine</label>
+        @Html.DropDownListFor(model => model.MachineId, (IEnumerable<SelectListItem>)ViewBag.Machines, "Select Machine", new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label for="ComponentId">Component</label>
+        @Html.DropDownListFor(model => model.ComponentId, (IEnumerable<SelectListItem>)ViewBag.Components, "Select Component", new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label for="OperationCode">Operation Code</label>
+        @Html.EditorFor(model => model.OperationCode, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label for="OperationName">Operation Name</label>
+        @Html.EditorFor(model => model.OperationName, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label for="OperationDescription">Operation Description</label>
+        @Html.EditorFor(model => model.OperationDescription, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label for="OperationType">Operation Type</label>
+        @Html.DropDownListFor(model => model.OperationType, Enum.GetValues(typeof(OperationType)).Cast<OperationType>().Select(e => new SelectListItem
+   {
+       Value = e.ToString(),
+       Text = e.ToString()
+   }), "Select Operation Type", new { @class = "form-control" })
+    </div>
+
+    <button type="submit" class="btn btn-primary">Create</button>
+</form>

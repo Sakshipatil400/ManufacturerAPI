@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Manufacturing.Data.Models.ComponentOperation>
+
+<h1>Component Operation List</h1>
+
+<p>
+    <a href="@Url.Action("Create", "ComponentOperation")" class="btn btn-primary">Create New Component Operation</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Operation Code</th>
+            <th>Operation Name</th>
+            <th>Machine</th>
+            <th>Component</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.OperationCode</td>
+                <td>@item.OperationName</td>
+                <td>@item.Machine.MachineName</td> <!-- Display machine name -->
+                <td>@item.Component.ComponentName</td> <!-- Display component name -->
+                <td>
+                    <a href="@Url.Action("Edit", new { id = item.Id })">Edit</a> |
+                    <a href="@Url.Action("Delete", new { id = item.Id })">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

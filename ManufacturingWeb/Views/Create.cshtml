@@ -1,0 +1,27 @@
+﻿@model Manufacturing.Data.Models.Machine
+
+<h2>Create Machine</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label>Name</label>
+        <input class="form-control" name="MachineName" />
+    </div>
+
+    <div class="form-group">
+        <label>Serial Number</label>
+        <input class="form-control" name="MachineSerialNumber" />
+    </div>
+
+    <div class="form-group">
+        <label>Model</label>
+        <input class="form-control" name="MachineModel" />
+    </div>
+
+    <div class="form-group">
+        <label>Year</label>
+        <input class="form-control" type="number" name="YearOfManufacture" />
+    </div>
+
+    <button class="btn btn-success mt-3">Save</button>
+</form>

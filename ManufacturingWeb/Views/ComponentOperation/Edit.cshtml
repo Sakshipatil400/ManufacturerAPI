@@ -1,0 +1,55 @@
+﻿ @model Manufacturing.Data.Models.ComponentOperation
+@using Manufacturing.Data.Models
+
+<h2>Edit Component Operation</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label>Operation Code</label>
+        <input asp-for="OperationCode" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Operation Name</label>
+        <input asp-for="OperationName" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Description</label>
+        <textarea asp-for="OperationDescription" class="form-control"></textarea>
+    </div>
+
+    <div class="form-group">
+        <label>Operation Type</label>
+        <select asp-for="OperationType" class="form-control"
+                asp-items="Html.GetEnumSelectList<OperationType>()"></select>
+    </div>
+
+    <div class="form-group">
+        <label>Machine</label>
+        <select asp-for="MachineId" class="form-control">
+            @foreach (var m in ViewBag.Machines)
+            {
+                <option value="@m.Id" selected="@(Model.MachineId == m.Id)">
+                    @m.Id - @m.MachineName
+                </option>
+            }
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Component</label>
+        <select asp-for="ComponentId" class="form-control">
+            @foreach (var c in ViewBag.Components)
+            {
+                <option value="@c.Id" selected="@(Model.ComponentId == c.Id)">
+                    @c.Id - @c.ComponentName
+                </option>
+            }
+        </select>
+    </div>
+
+    <button class="btn btn-primary">Update</button>
+</form>

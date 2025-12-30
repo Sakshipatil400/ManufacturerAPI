@@ -1,0 +1,33 @@
+﻿@model IEnumerable<Manufacturing.Data.Models.MachineManufacturer>
+
+@{
+    ViewData["Title"] = "Manufacturers";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>
+    <a href="@Url.Action("Create", "MachineManufacturer")" class="btn btn-primary">Create New Manufacturer</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Name)</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var manufacturer in Model)
+        {
+            <tr>
+                <td>@manufacturer.Name</td>
+                <td>
+                    <!-- Update the Edit URL to include the controller name -->
+                    <a href="@Url.Action("Edit", "MachineManufacturer", new { id = manufacturer.Id })">Edit</a> |
+                    <a href="@Url.Action("Delete", "MachineManufacturer", new { id = manufacturer.Id })">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

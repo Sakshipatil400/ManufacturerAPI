@@ -1,0 +1,585 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\machinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\machinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\componentoperation\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\componentoperation\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\componentoperationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\componentoperationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\machinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\machinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\componentoperationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\componentoperationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\manufacturing.data\\models\\componentoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|solutionrelative:manufacturing.data\\models\\componentoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\manufacturing.data\\models\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|solutionrelative:manufacturing.data\\models\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\manufacturing.data\\models\\component.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|solutionrelative:manufacturing.data\\models\\component.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\machines\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\machines\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\machines\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\machines\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\machines\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\machines\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\machines\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\machines\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\componentoperation\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\componentoperation\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\component\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\component\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\manufacturing.data\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3826DE15-AEA5-4CE2-B68E-B8B9BAC700CB}|Manufacturing.Data\\Manufacturing.Data.csproj|solutionrelative:manufacturing.data\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\componentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\componentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\componentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\componentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\controllers\\machinemanufacturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\controllers\\machinemanufacturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\controllers\\machinemanufacturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\controllers\\machinemanufacturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingapi\\manufacturingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4626C41B-A6BB-4D50-82BE-BDD206368D9B}|ManufacturingAPI\\ManufacturingAPI.csproj|solutionrelative:manufacturingapi\\manufacturingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\location\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\location\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|c:\\users\\dell\\source\\repos\\manufacturingsolution\\manufacturingweb\\views\\location\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB15B554-ADD6-4F99-BC06-6E8CA28899D5}|ManufacturingWeb\\ManufacturingWeb.csproj|solutionrelative:manufacturingweb\\views\\location\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MachinesController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\MachinesController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\MachinesController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\MachinesController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\MachinesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:25:51.157Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\ComponentOperation\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\ComponentOperation\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\ComponentOperation\\Edit.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\ComponentOperation\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:03:07.236Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComponentOperationController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\ComponentOperationController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\ComponentOperationController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\ComponentOperationController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\ComponentOperationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T08:12:33.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:34:51.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MachinesController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\MachinesController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\MachinesController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\MachinesController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\MachinesController.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAswBgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:34:54.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ComponentOperation.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\ComponentOperation.cs",
+              "RelativeDocumentMoniker": "Manufacturing.Data\\Models\\ComponentOperation.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\ComponentOperation.cs",
+              "RelativeToolTip": "Manufacturing.Data\\Models\\ComponentOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:02:55.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComponentOperationController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\ComponentOperationController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\ComponentOperationController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\ComponentOperationController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\ComponentOperationController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAApwEUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T08:12:33.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Machine.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\Machine.cs",
+              "RelativeDocumentMoniker": "Manufacturing.Data\\Models\\Machine.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\Machine.cs",
+              "RelativeToolTip": "Manufacturing.Data\\Models\\Machine.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:44:35.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Component.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\Component.cs",
+              "RelativeDocumentMoniker": "Manufacturing.Data\\Models\\Component.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\Component.cs",
+              "RelativeToolTip": "Manufacturing.Data\\Models\\Component.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:06:23.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAwwI0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:41:17.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:08:53.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Machines\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Delete.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Machines\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T12:06:16.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Index.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Machines\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Index.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Machines\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T10:35:12.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Machines\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Edit.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Machines\\Edit.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T12:36:38.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Create.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Machines\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Machines\\Create.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Machines\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T05:22:34.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\ComponentOperation\\Create.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\ComponentOperation\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\ComponentOperation\\Create.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\ComponentOperation\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABsAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T10:44:22.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Component\\Create.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Component\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Component\\Create.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Component\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T11:08:16.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAALAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T04:23:48.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "Manufacturing.Data\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\Manufacturing.Data\\Models\\Enums.cs",
+              "RelativeToolTip": "Manufacturing.Data\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:06:14.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LocationController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\LocationController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\LocationController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\LocationController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\LocationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T05:23:58.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T05:23:31.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MachineManufacturerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\MachineManufacturerController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\MachineManufacturerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\MachineManufacturerController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\MachineManufacturerController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAwwIUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T04:43:22.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LocationController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\LocationController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\LocationController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\LocationController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\LocationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T05:24:55.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ManufacturingAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\ManufacturingAPI.csproj",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\ManufacturingAPI.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\ManufacturingAPI.csproj",
+              "RelativeToolTip": "ManufacturingAPI\\ManufacturingAPI.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T09:47:37.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T05:47:35.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Location\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Location\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Location\\Edit.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Location\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T05:34:08.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MachineManufacturerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\MachineManufacturerController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\MachineManufacturerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\MachineManufacturerController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\MachineManufacturerController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAG0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T04:21:36.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:34:52.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:34:52.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T12:34:52.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ComponentController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\ComponentController.cs",
+              "RelativeDocumentMoniker": "ManufacturingAPI\\Controllers\\ComponentController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingAPI\\Controllers\\ComponentController.cs",
+              "RelativeToolTip": "ManufacturingAPI\\Controllers\\ComponentController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowFwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:49:44.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ComponentController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\ComponentController.cs",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Controllers\\ComponentController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Controllers\\ComponentController.cs",
+              "RelativeToolTip": "ManufacturingWeb\\Controllers\\ComponentController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAApwDYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:41:23.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Location\\Index.cshtml",
+              "RelativeDocumentMoniker": "ManufacturingWeb\\Views\\Location\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ManufacturingSolution\\ManufacturingWeb\\Views\\Location\\Index.cshtml",
+              "RelativeToolTip": "ManufacturingWeb\\Views\\Location\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T10:37:09.451Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 603,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

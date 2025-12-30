@@ -1,0 +1,37 @@
+﻿@model Manufacturing.Data.Models.Component
+@using Manufacturing.Data.Models
+
+
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label for="ComponentName">Component Name</label>
+        @Html.EditorFor(model => model.ComponentName, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label for="PartNo">Part Number</label>
+        <input asp-for="PartNo" class="form-control" />
+        <span asp-validation-for="PartNo" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label for="ECN">ECN</label>
+        <input asp-for="ECN" class="form-control" />
+        <span asp-validation-for="ECN" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label for="CustomerId">Customer</label>
+        @Html.DropDownListFor(
+                 model => model.CustomerId,  // Bind to CustomerId (long type)
+                 (IEnumerable<SelectListItem>)ViewBag.Customers,  // List of SelectListItem from ViewBag
+                 "Select Customer",  // Default text
+                 new { @class = "form-control" }  // Additional CSS classes
+                 )
+        <span asp-validation-for="CustomerId" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

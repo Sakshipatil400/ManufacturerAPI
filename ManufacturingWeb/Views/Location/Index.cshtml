@@ -1,0 +1,31 @@
+﻿@model IEnumerable<Manufacturing.Data.Models.Location>
+
+<h2>Locations</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Latitude</th>
+            <th>Longitude</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var location in Model)
+        {
+            <tr>
+                <td>@location.Name</td>
+                <td>@location.Latitude</td>
+                <td>@location.Longitude</td>
+                <td>
+                    <a href="@Url.Action("Edit", new { id = location.Id })" class="btn btn-primary">Edit</a>
+                    <a href="@Url.Action("Delete", new { id = location.Id })" class="btn btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a href="@Url.Action("Create", "Location")" class="btn btn-success">Create New Location</a>
+

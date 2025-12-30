@@ -1,0 +1,28 @@
+﻿@model Manufacturing.Data.Models.Component
+@using Manufacturing.Data.Models
+<h2>Delete Component</h2>
+
+<h4>Are you sure you want to delete this component?</h4>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Name</dt>
+        <dd class="col-sm-10">@Model.ComponentName</dd>
+
+        <dt class="col-sm-2">Part No</dt>
+        <dd class="col-sm-10">@Model.PartNo</dd>
+
+        <dt class="col-sm-2">ECN</dt>
+        <dd class="col-sm-10">@Model.ECN</dd>
+
+        <dt class="col-sm-2">Customer</dt>
+        <dd class="col-sm-10">@Model.Customer?.Name</dd>
+    </dl>
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+

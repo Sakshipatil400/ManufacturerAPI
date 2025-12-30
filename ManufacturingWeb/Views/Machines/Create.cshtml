@@ -1,0 +1,74 @@
+﻿@model Manufacturing.Data.Models.Machine
+@using Manufacturing.Data.Models
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+@{
+    ViewData["Title"] = "Add Machine";
+
+    var Locations = ViewBag.Locations as List<Location> ?? new List<Location>();
+    var Manufacturers = ViewBag.Manufacturers as List<MachineManufacturer> ?? new List<MachineManufacturer>();
+}
+
+<h2>Add Machine</h2>
+
+<form method="post">
+
+    <div class="form-group mb-3">
+        <label asp-for="MachineName"></label>
+        <input class="form-control" asp-for="MachineName" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="MachineSerialNumber"></label>
+        <input class="form-control" asp-for="MachineSerialNumber" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="MachineModel"></label>
+        <input class="form-control" asp-for="MachineModel" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="YearOfManufacture"></label>
+        <input type="number" class="form-control" asp-for="YearOfManufacture" />
+    </div>
+
+    <!-- Location -->
+    <div class="form-group mb-3">
+        <label asp-for="LocationId"></label>
+        <select asp-for="LocationId"
+                asp-items="@(new SelectList(Locations, "Id", "Name"))"
+                class="form-control">
+            <option value="">-- Select Location --</option>
+        </select>
+    </div>
+
+    <!-- Manufacturer -->
+    <div class="form-group mb-3">
+        <label asp-for="MachineManufacturerId"></label>
+        <select asp-for="MachineManufacturerId"
+                asp-items="@(new SelectList(Manufacturers, "Id", "Name"))"
+                class="form-control">
+            <option value="">-- Select Manufacturer --</option>
+        </select>
+    </div>
+
+    <!-- Machine Type (ENUM) -->
+    <div class="form-group mb-3">
+        <label asp-for="TypeOfMachine"></label>
+        @Html.DropDownListFor(
+                 m => m.TypeOfMachine,
+                 Enum.GetValues(typeof(MachineType))
+                 .Cast<MachineType>()
+                 .Select(mt => new SelectListItem
+        {
+            Value = ((int)mt).ToString(),
+            Text = mt.ToString()
+        }),
+                 "Select Machine Type",
+                 new { @class = "form-control" }
+                 )
+    </div>
+
+    <button class="btn btn-success mt-3">Save</button>
+</form>

@@ -1,0 +1,32 @@
+﻿@model IEnumerable<Manufacturing.Data.Models.Customer>
+
+<h1>Customer List</h1>
+
+<p>
+    <a href="@Url.Action("Create")">Create New Customer</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var customer in Model)
+        {
+            <tr>
+                <td>@customer.Id</td>
+                <td>@customer.Name</td>
+                <td>
+                    
+                    <a href="@Url.Action("Edit", new { id = customer.Id })">Edit</a> |
+                    <a href="@Url.Action("Delete", new { id = customer.Id })">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+

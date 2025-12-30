@@ -1,0 +1,155 @@
+﻿@model Manufacturing.Data.Models.DashboardMetrics
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container">
+    <h2 class="section-title">Dashboard</h2>
+    <div class="row">
+        <!-- Machines Card -->
+        <div class="col-md-3">
+            <div class="card card-machine">
+                <div class="card-header">
+                    <h4>Machines</h4>
+                </div>
+                <div class="card-body">
+                    <p>@Model.MachineCount</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Components Card -->
+        <div class="col-md-3">
+            <div class="card card-components">
+                <div class="card-header">
+                    <h4>Components</h4>
+                </div>
+                <div class="card-body">
+                    <p>@Model.ComponentCount</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Locations Card -->
+        <div class="col-md-3">
+            <div class="card card-locations">
+                <div class="card-header">
+                    <h4>Locations</h4>
+                </div>
+                <div class="card-body">
+                    <p>@Model.LocationCount</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Manufacturers Card -->
+        <div class="col-md-3">
+            <div class="card card-manufacturers">
+                <div class="card-header">
+                    <h4>Manufacturers</h4>
+                </div>
+                <div class="card-body">
+                    <p>@Model.ManufacturerCount</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Custom Styles -->
+<style>
+    body {
+        background-color: #f7f9fc; /* Light background color for the page */
+    }
+
+    /* Styling the Section Title */
+    .section-title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #4e73df; /* Blue for section title */
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    /* Card Styling */
+    .card {
+        border-radius: 8px;
+        border: none;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px); /* Hover effect to slightly raise the card */
+        }
+
+    /* Custom Color for Machine Card */
+    .card-machine {
+        background-color: #f8d7da; /* Light Pink Background */
+        color: #e31b6d; /* Darker Pink Text */
+    }
+
+        .card-machine .card-header {
+            background-color: #f8d7da;
+            color: #e31b6d;
+        }
+
+        .card-machine .card-body p {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+    /* Custom Color for Components Card */
+    .card-components {
+        background-color: #d1ecf1; /* Light Blue */
+        color: #0c5460; /* Dark Blue Text */
+    }
+
+        .card-components .card-header {
+            background-color: #d1ecf1;
+            color: #0c5460;
+        }
+
+        .card-components .card-body p {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+    /* Custom Color for Locations Card */
+    .card-locations {
+        background-color: #e2e3e5; /* Light Gray */
+        color: #6c757d; /* Gray Text */
+    }
+
+        .card-locations .card-header {
+            background-color: #e2e3e5;
+            color: #6c757d;
+        }
+
+        .card-locations .card-body p {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+    /* Custom Color for Manufacturers Card */
+    .card-manufacturers {
+        background-color: #d4edda; /* Light Green */
+        color: #155724; /* Dark Green Text */
+    }
+
+        .card-manufacturers .card-header {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .card-manufacturers .card-body p {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+    /* Responsive Adjustments */
+  
+
+    
+</style>

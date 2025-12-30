@@ -1,0 +1,83 @@
+﻿@model Manufacturing.Data.Models.Machine
+@using Manufacturing.Data.Models
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+<form method="post">
+
+    <div class="form-group">
+        <label asp-for="MachineName"></label>
+        <input asp-for="MachineName" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="MachineSerialNumber"></label>
+        <input asp-for="MachineSerialNumber" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="MachineModel"></label>
+        <input asp-for="MachineModel" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="YearOfManufacture"></label>
+        <input asp-for="YearOfManufacture" type="number" class="form-control" required />
+    </div>
+
+    <!-- Machine Type (ENUM) -->
+    <div class="form-group">
+        <label asp-for="TypeOfMachine"></label>
+
+        @{
+            var machineTypeList = Enum.GetValues(typeof(MachineType))
+            .Cast<MachineType>()
+            .Select(e => new SelectListItem
+            {
+                Value = ((int)e).ToString(),   // ✅ INT value
+                Text = e.ToString(),
+                Selected = (e == Model.TypeOfMachine) // ✅ auto-select
+            })
+            .ToList();
+        }
+
+        <select asp-for="TypeOfMachine"
+                asp-items="machineTypeList"
+                class="form-control"
+                required>
+            <option value="">-- Select Machine Type --</option>
+        </select>
+    </div>
+
+    <!-- Location -->
+    <div class="form-group">
+        <label asp-for="LocationId"></label>
+        <select asp-for="LocationId"
+                asp-items="@(new SelectList(ViewBag.Locations, "Id", "Name", Model.LocationId))"
+                class="form-control"
+                required>
+            <option value="">Select a Location</option>
+        </select>
+    </div>
+
+    <!-- Manufacturer -->
+    <div class="form-group">
+        <label asp-for="MachineManufacturerId"></label>
+        <select asp-for="MachineManufacturerId"
+                asp-items="@(new SelectList(ViewBag.Manufacturers, "Id", "Name", Model.MachineManufacturerId))"
+                class="form-control"
+                required>
+            <option value="">Select a Manufacturer</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+
+</form>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger mt-3">
+        @ViewBag.Error
+    </div>
+}

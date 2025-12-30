@@ -1,0 +1,44 @@
+﻿@model List<Manufacturing.Data.Models.Machine>
+
+<h2>Machines</h2>
+
+<a class="btn btn-primary" href="/Machines/Create">Add Machine</a>
+
+<table class="table table-bordered table-striped mt-3">
+    <thead class="table-dark">
+        <tr>
+            <th>Name</th>
+            <th>Serial</th>
+            <th>Model</th>
+            <th>Year</th>
+            <th>Type</th>
+            <th>Location</th>
+            <th>Manufacturer</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var m in Model)
+        {
+            <tr>
+                <td>@m.MachineName</td>
+                <td>@m.MachineSerialNumber</td>
+                <td>@m.MachineModel</td>
+                <td>@m.YearOfManufacture</td>
+                <td>@m.TypeOfMachine</td>
+
+                <!-- Location from navigation property -->
+                <td>@m.Location?.Name</td>
+
+                <!-- Manufacturer from navigation property -->
+                <td>@m.MachineManufacturer?.Name</td>
+                <td>
+                    <a href="@Url.Action("Edit", new { id = m.Id })" class="btn btn-primary">Edit</a>
+                    <a href="@Url.Action("Delete", new { id = m.Id })" class="btn btn-primary">Delete</a>
+                  @*   <a href="@Url.Action("Delete", new { id = m.Id })" class="btn btn-danger">Delete</a> *@
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
